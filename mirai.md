@@ -2,15 +2,14 @@
 
 oss:cli_proxy
 - What:
-  - 核心 fork 为 [laaaaaaaaaxxxx/CLIProxyAPI](https://github.com/laaaaaaaaaxxxx/CLIProxyAPI)，上游为 [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)；`custom` 初始基线为 [v8.0.36](https://github.com/router-for-me/CLIProxyAPI/tree/20c9095cac089c6a8e40554debe4dd8a19d4c14f)，当前基线为 [v8.1.13](https://github.com/router-for-me/CLIProxyAPI/tree/2609fdf2c93df26c4178528166f14f9248c4f1b2)。
+  - 核心 fork 为 [laaaaaaaaaxxxx/CLIProxyAPI](https://github.com/laaaaaaaaaxxxx/CLIProxyAPI)，上游为 [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)；`main` 初始基线为 [v8.0.36](https://github.com/router-for-me/CLIProxyAPI/tree/20c9095cac089c6a8e40554debe4dd8a19d4c14f)，当前基线为 [v8.1.13](https://github.com/router-for-me/CLIProxyAPI/tree/2609fdf2c93df26c4178528166f14f9248c4f1b2)。
 
 oss:分支
 - What:
-  - 两个 fork 均以 `main` 保留上游镜像，`custom` 承载自有补丁。
+  - 两个 fork 均以 `main` 为唯一的长期分支，承载自有补丁。
 - How:
   - 同步时
-    -- `main` → 服务端 fast-forward 到上游 main
-    -- `custom` → rebase 到上游 release tag，补丁逐条重放；上游已实现的部分取上游
+    -- `main` → rebase 到上游 release tag，补丁逐条重放；上游已实现的部分取上游
 - Rules:
   - 同步基线为上游 release tag，不是上游主线头。
 - status:
